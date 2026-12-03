@@ -157,10 +157,6 @@ These can be passed directly to a model, e.g. `LogisticRegression` or `RandomFor
 Ideas for taking this project further:
 
 - Use `OrdinalEncoder` with an explicit category order (`"0" < "1" < "2" < "3+"`) for `dependents`, instead of relying on `LabelEncoder`'s alphabetical ordering
-- Wrap the steps in a scikit-learn `Pipeline` / `ColumnTransformer` for cleaner, reusable code
-- Compare SMOTE with class weights or other resampling methods
-- Add a modelling section and evaluate with precision, recall, F1, and ROC-AUC rather than accuracy alone
-- Add exploratory data analysis (distributions, correlations) before preprocessing
 
 ## Using This as a Template
 
